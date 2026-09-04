@@ -7,4 +7,4 @@ Milestones Overview:
 * Day-6 (Wed):
 * Day-7 (Thu):
 
-_milestones and to-do task are arranged in advanced in issues and milestones section on this repository_
+_milestones and to-do task are arranged more detailed in issues and milestones section on this repository_
