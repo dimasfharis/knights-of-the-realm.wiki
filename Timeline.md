@@ -1,1 +1,1 @@
-_detailed milestones and task included in issues and milestones section on this repository_
+_ milestones and to-do task arranged in issues and milestones section on this repository_
