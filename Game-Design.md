@@ -19,7 +19,13 @@
 
 
 ## Enemy System
+* Enemy randomly pick cards to interact with game world
+* (optional) enemy has the calculation for the decision it prefer (based on characteristic of enemy, whether it prefer aggressive/defensive type cards)
 
 
 ## Card System
-
+* Initial cards that player/enemy has is 4; 2 is picked, 2 is random. maximum card in deck is 7
+* Card can take character data and do something about it
+* Card that has been used, go in the stash, can't be used again until all of the remaining cards is used/discarded in stash
+* After a run stage, cards can be added/removed from the deck (it's like player's inventory system)
+* Cards can be upgraded/combined within specific type of cards
