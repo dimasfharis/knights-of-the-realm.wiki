@@ -10,7 +10,7 @@
 
 ## Game Overview & Core Loop
 * The game's genre is 2D Turn-Based Deckbuilder
-* Player and enemy has maximum of 4 character in a row to be played, and has maximum 8 cards (4 in initial game, 2 picked by player, 2 random)
+* Player and enemy has maximum of 4 character in a row to be played, and has maximum 7 cards (4 in initial game, 2 picked by player, 2 random)
 * Player pick cards maximum to 3 to interact with game world
 * The win condition of the game run is when the player success to beat all of the enemy's character, applied otherwise
 * Player can draw a new card every stage clear (and can edit the card deck; add, remove or upgrade/combine)
