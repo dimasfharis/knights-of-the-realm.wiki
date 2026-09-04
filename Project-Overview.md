@@ -18,3 +18,4 @@ The wiki is contains:
 3. Timeline
 4. Game Design
 5. System Architecture
+6. Polishing Stages
